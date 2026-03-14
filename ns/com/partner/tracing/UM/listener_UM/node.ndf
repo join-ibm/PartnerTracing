@@ -50,8 +50,8 @@
     <value name="processingSuspended">false</value>
     <value name="retrievalSuspended">false</value>
     <value name="transportAckSize">1</value>
-    <value name="deliverEnabled">true</value>
-    <value name="executeEnabled">true</value>
+    <value name="deliverEnabled">false</value>
+    <value name="executeEnabled">false</value>
     <value name="ordering">0</value>
     <value name="joinTimeout">86400000</value>
     <value name="serialSuspendOnError">false</value>
